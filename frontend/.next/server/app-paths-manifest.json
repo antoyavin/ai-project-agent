@@ -1,0 +1,9 @@
+{
+  "/artifacts/charter/page": "app/artifacts/charter/page.js",
+  "/artifacts/wbs/page": "app/artifacts/wbs/page.js",
+  "/assistant/page": "app/assistant/page.js",
+  "/evm/page": "app/evm/page.js",
+  "/registers/page": "app/registers/page.js",
+  "/registers/resources/page": "app/registers/resources/page.js",
+  "/registers/requirements/page": "app/registers/requirements/page.js"
+}
